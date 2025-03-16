@@ -1,0 +1,14 @@
+# ✨ TEAM NO 6 ✨  
+🚀 *"Together we rise, innovate, and achieve!"*  
+
+---
+
+## 🏆 Meet the Squad  
+
+| 🌟 Name       | 🎲 Roll No | 🆔 USN        | 🔗 GitHub Profile | 📞 Phone        | 📧 Contact Email          |
+|--------------|-----------|--------------|-------------------|----------------|---------------------------|
+| 🔹 **Akshith**  | `344`      | `01FE24BCS236`  | [@Akshith-92](https://github.com/Akshith-92) | 📱 `7993981512` | ✉️ akshuasm4ever@example.com |
+| 🔹 **Beeresh**  | `370`      | `01FE24BCS099`  | [@janesmith](https://github.com/janesmith) | 📱 `9148393705` | ✉️ janesmith@example.com |
+| 🔹 **Aishwarya** | `363`       | `01FE24BCS067`  | [@AishwaryaRaikar-363](https://github.com/AishwaryaRaikar-363) | 📱 `8431876371` | ✉️ alicebrown@example.com |
+| 🔹 **Khushi**   | `367`       | `01FE24BCS072`  | [@khushi2821](https://github.com/khushi2821) | 📱 `7676033753` | ✉️ bobwhite@example.com |
+
