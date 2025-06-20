@@ -1,5 +1,5 @@
 
-<h1>Material Energy Consumption Wiki</h1>
+<h1>Material Energy Consumption </h1>
 
 <table>
   <thead>
